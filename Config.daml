@@ -5,12 +5,12 @@
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://schemas.esri.com/DADF/Registry file:///C:/Program%20Files/ArcGIS/Pro/bin/ArcGIS.Desktop.Framework.xsd">
 
-	<AddInInfo id="StreetViewer_1.0.0" version="1.0.0" desktopVersion="3.0.36057">
+	<AddInInfo id="StreetViewer_1.0.0" version="1.0.0" desktopVersion="3.5.0">
 		<Name>StreetViewer</Name>
 		<Description>A simple tool that opens Google Street View in a browser with a map click.</Description>
 		<Image></Image>
-		<Author>felix</Author>
-		<Date>2023-07-06</Date>
+		<Author>Ash Mitchell</Author>
+		<Date>2026-12-10</Date>
 		<Subject>Map Exploration</Subject>
 	</AddInInfo>
 	<modules>
